@@ -1,0 +1,249 @@
+ body {
+
+        background: #03254c ;
+        margin: 0;
+}
+.header {
+    display: flex;
+    flex-direction: column;
+        align-items: center; /* Centers the image vertically */
+    position: relative;
+    top: 0;
+   
+}
+.navbar {
+    width: 100%; /* Full width */
+    background-color: #333; /* Background color of the nav bar */
+    display: flex; /* Use flexbox for layout */
+    justify-content: center; /* Center nav items */
+}
+
+.nav-list {
+    list-style-type: none; /* Remove default list styles */
+    padding: 0; /* Remove default padding */
+    margin: 0; /* Remove default margin */
+    display: flex; /* Use flex for horizontal layout */
+}
+
+.nav-list li {
+    margin: 0 20px; /* Spacing between nav items */
+}
+
+.nav-list a {
+    color: white; /* Text color */
+    text-decoration: none; /* Remove underline */
+    font-weight: bold; /* Make text bold */
+    transition: color 0.3s ease; /* Smooth transition on hover */
+}
+
+.nav-list a:hover {
+    color: #ffcc00; /* Change color on hover */
+}
+
+.logo {
+    width: 200px; /* Adjusts the width of the logo */
+    height: auto; /* Maintains aspect ratio */
+    margin: 20px; /* Adds space around the logo */
+    box-shadow: 0 4px  10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s  ease, filter 0.3s ease;
+   
+}
+.logo:hover {
+    transform: scale(1.05); /* Slightly enlarge image on hover */
+    filter: grayscale(0%); /* Remove grayscale on hover */
+}
+
+
+.caption {
+    margin-top:0px;
+    font-size: 30px;
+    text-align: center;
+    color : #FFFFFF;
+    text-transform: uppercase;
+
+}
+
+ .animated-button {
+    margin-top: 20px; /* Space between caption and button */
+    padding: 10px 20px; /* Button padding */
+    font-size: 16px; /* Font size for button text */
+    color: white; /* Text color */
+    background-color: #1167b1; /* Button background color */
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s ease, transform 0.3s ease; 
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.animated-button:hover {
+    background-color: #2a9df4; /* Darker color on hover */
+    transform: scale(1.1); /* Slightly enlarge button on hover */
+}
+.second-image {
+    width: 300px; /* Set your desired width */
+    height: auto; /* Maintains aspect ratio */
+    margin-top: 20px; /* Adds space above the second image */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Adds shadow */
+    transition: transform 0.3s ease, filter 0.3s ease; /* Animation for transform and filter */
+    
+}
+
+.second-image:hover {
+    transform: scale(1.05); /* Slightly enlarge image on hover */
+    
+}
+.additional-text {
+    margin-top: 20px; /* Space above the additional text */
+    font-size: 16px; /* Font size for the additional text */
+    color: #FFFFFF; /* Color for the additional text */
+    text-align: center; /* Centers the text */
+    text-transform: uppercase
+}
+
+.extra-button {
+    margin-top: 20px; /* Adds space above the extra button */
+    padding: 10px 20px; /* Button padding */
+    font-size: 16px; /* Font size for button text */
+    color: white; /* Text color for button */
+    background-color: #28a745; /* Green background color for variety */
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Animation for background and transform */
+    text-transform: uppercase; /* Makes text uppercase */
+    font-weight: bold; /* Makes text bold */
+}
+
+.extra-button:hover {
+    background-color: #218838; /* Darker green color on hover */
+    transform: scale(1.1); /* Slightly enlarge button on hover */
+}
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba (0, 0, 0, 0.7); /* Black w/ opacity */
+}
+
+.modal-content {
+    background-color:f7fcf5;
+    margin: 10% auto; /* 15% from the top and centered */
+    padding: 30px;
+    border: 1px solid #888; /* Border color */
+    width: 80%; /* Width of modal */
+    max-width: 450px; /* Maximum width */
+    border-radius: 12px; /* Rounded corners */
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.modal-content h6 {
+    font-size: 24px; /* Increase font size for the title */
+    margin-bottom: 15px; /* Space below the title */
+    color: #333; /* Dark color for title */
+}
+.modal-content p {
+    font-size: 12px; /* Font size for the message */
+    margin-bottom: 20px; /* Space below paragraph */
+    color: #555; /* Subtle gray color for the text */
+}
+.confirm-button, .close-window {
+    padding: 10px 20px; /* Button padding */
+    background-color: #007BFF; /* Button background color */
+    color: white; /* Text color for button */
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Smooth transition */
+    font-weight: bold; /* Bold font for buttons */
+    font-size: 16px; /* Font size for buttons */
+    margin: 5px; /* Space between buttons */
+}
+.confirm-button:hover, .close-window:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    transform: scale(1.05); /* Slightly enlarge button on hover */
+}
+.close {
+    color: #aaa; /* Gray color */
+    float: right; /* Aligns to the right */
+    font-size: 28px; /* Font size for close button */
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black; /* Dark color on hover */
+    text-decoration: none; /* Remove underline */
+    cursor: pointer; /* Pointer cursor on hover */
+}
+
+.footer {
+    background-color: #333; /* Dark background color */
+    color: white; /* White text color */
+    text-align: center; /* Center the text */
+    padding: 20px; /* Padding for the footer */
+    position: relative; /* Position relative if you want to use absolute positioning for child elements */
+    bottom: 0; /* Stick to the bottom if wanted */
+    width: 100%; /* Full width */
+}
+
+.footer-links {
+    margin-top: 10px; /* Margin above the links */
+}
+
+.footer-links a {
+    color: #ffcc00; /* Link color */
+    text-decoration: none; /* Remove underline */
+    margin: 0 10px; /* Spacing between links */
+}
+
+.footer-links a:hover {
+    text-decoration: underline; /* Underline on hover */
+}
+
+
+.modal-content form {
+    display: flex;
+    flex-direction: column; /* Aligns form elements in a column */
+    background-color: #f8f9fa; /* Light gray background for the form */
+    padding: 20px; /* Padding inside the form */
+    border-radius: 10px; /* Rounded corners */
+}
+}
+
+.modal-content label {
+    margin-bottom: 10px; /* Space below the label */
+    margin-bottom: 10px; /* Space below the label */
+    font-weight: bold; /* Make label text bold */
+    color: #333
+}
+
+.modal-content input[type="text"] {
+    padding: 10px; /* Padding inside the text input */
+    margin-bottom: 20px; /* Space below the input */
+    border: 1px solid #ccc; /* Border color */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size for the input */
+
+}
+
+.confirm-button {
+    padding:10px;
+    background-color: #28a745; /* Green background color */
+    color: white; /* Text color for button */
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s ease; /* Smooth transition for background */
+    font-size: 16px; /* Font size for the button */
+
+}
+
+.confirm-button:hover {
+    background-color: #218838; /* Darker green on hover */
+}
